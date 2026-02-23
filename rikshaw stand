@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rickshaw stand in Gulberg 🛺</title>
+</head>
+<style>
+
+.parking {
+    height: 500px;
+    background-color: rgb(240, 229, 229);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rickshaw {
+    width: 100px;
+    height: 100px;
+    background-color: green; 
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rickshaw img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+</style>
+<body>
+<div class="parking">
+    <div class="rickshaw"><img src="rickshaw.jpg" alt="Rickshaw"></div>
+        <div class="rickshaw"><img src="rickshaw.jpg" alt="Rickshaw"></div>
+        <div class="rickshaw"><img src="rickshaw.jpg" alt="Rickshaw"></div>
+</div>
+</body>
+</html>
